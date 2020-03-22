@@ -4,7 +4,7 @@
 
 El objetivo del trabajo consiste en desarrollar un coche capaz de aparcar de forma autónoma con la ayuda de un 
 conjunto de sensores que analizará el entorno y permitirá al automóvil realizar la maniobra tanto en paralelo como en vertical.
-
+![](https://github.com/aigora/twA109_1920-autopark/blob/master/Doc1.jpg)
 ***
 
 **Objetivos del trabajo:**                                                                        
