@@ -7,15 +7,17 @@ conjunto de sensores que analizará el entorno y permitirá al automóvil realiz
 
 ***
 
-**Objetivos del trabajo:**                                                                                      
+**Objetivos del trabajo:**                                                                        
+   * Consultar bibliografía para seleccionar un algoritmo sencillo para la fusión de sensores.                       
+   * Programar el automóvil para que sea capaz de aparcar con la información captada por los sensores.                    
+   * Transmitir la información al arduino para que este sea capaz de tomar las decisiones programadas desde el PC.                                              
+   * Elaborar un modelo gráfico del contexto percibido.  
 
- Consultar bibliografía para seleccionar un algoritmo sencillo para la fusión de sensores.
- Programar la plataforma móvil para que sea capaz de girar 360 grados mientras
-captura las medidas que proporciona cada uno de los sensores.
- Transmitir las medidas al PC y alimentar con ellas el algoritmo de fusión de sensores.
- Elaborar un modelo gráfico del contexto percibido.
-Hardware
-PC, Arduino UNO Rev. 3, Sensor de ultrasonidos, sensor de infrarrojos, servomotores.
-Software
-Desarrollo en C/C++ con Visual Studio y Openframework. Programación del microcontrolador
-a través del IDE de Arduino. 
+***
+                                                           
+**Hardware**
+PC, Arduino Mega, sensores de ultrasonidos HC-SR04 (4 piezas), sensor de velocidad infrarrojo LM 393, servomotores,  
+batería Lipo (7,4 V 850 mAh), cables, kit coche+ruedas+4motores.                                                                                                            
+**Software**
+Desarrollo en C/C++ con Visual Studio y Openframework. Programación del microcontrolador                                                     
+a través del IDE de Arduino.                                                                                                      
