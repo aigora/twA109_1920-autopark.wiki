@@ -2,7 +2,6 @@
 
 ***
 
-Descripción del trabajo
 El objetivo del trabajo consiste en desarrollar un coche capaz de aparcar de forma autónoma con la ayuda de un 
 conjunto de sensores que analizará el entorno y permitirá al automóvil realizar la maniobra tanto en paralelo como en vertical.
 
