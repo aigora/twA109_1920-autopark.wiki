@@ -7,7 +7,8 @@ conjunto de sensores que analizará el entorno y permitirá al automóvil realiz
 
 ***
 
-* Objetivos del trabajo.
+**Objetivos del trabajo:**                                                                                      
+
  Consultar bibliografía para seleccionar un algoritmo sencillo para la fusión de sensores.
  Programar la plataforma móvil para que sea capaz de girar 360 grados mientras
 captura las medidas que proporciona cada uno de los sensores.
