@@ -15,12 +15,12 @@ conjunto de sensores que analizará el entorno y permitirá al automóvil realiz
 
 ***
                                                            
-**Hardware**
+**Hardware**                                                                                     
 PC, Arduino Mega, sensores de ultrasonidos HC-SR04 (4 piezas), sensor de velocidad infrarrojo LM 393, servomotores,  
 batería Lipo (7,4 V 850 mAh), cables, kit coche+ruedas+4motores.
 
 ***
                                                                                                             
-**Software**
+**Software**                                                                                      
 Desarrollo en C/C++ con Visual Studio y Openframework. Programación del microcontrolador                                                     
 a través del IDE de Arduino.                                                                                                      
