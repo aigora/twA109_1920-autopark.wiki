@@ -1,4 +1,4 @@
-_Título del trabajo_
+> _Título del trabajo_
 
 
 Plataforma experimental para fusión de sensores.
