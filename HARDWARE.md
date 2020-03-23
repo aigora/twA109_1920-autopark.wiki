@@ -24,7 +24,7 @@ El sensor se basa simplemente en medir el tiempo entre el envío y la recepción
 Es decir, el sonido tarda 29,2 microsegundos en recorrer un centímetro. Por tanto, podemos obtener la distancia a partir del tiempo entre la emisión y recepción del pulso mediante la siguiente ecuación.
 
 
-Distancia(cm)= \frac {Tiempo(\mu s)}{29.2 \cdot 2}
+![](https://github.com/aigora/twA109_1920-autopark/blob/master/Captura%20de%20pantalla%202020-03-23%20a%20las%2011.26.16.png)
 
 
 
