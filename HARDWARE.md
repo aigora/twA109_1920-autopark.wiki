@@ -18,8 +18,7 @@ Los sensores de ultrasonidos son sensores de baja precisión. La orientación de
 
 El sensor se basa simplemente en medir el tiempo entre el envío y la recepción de un pulso sonoro. Sabemos que la velocidad del sonido es 343 m/s en condiciones de temperatura 20 ºC, 50% de humedad, presión atmosférica a nivel del mar. Transformando unidades resulta
 
-
-343 \frac{m}{s} \cdot{} 100 \frac{cm}{m} \cdot{} \frac{1}{1000000} \frac{s}{\mu s} = \frac{1}{29.2} \frac{cm}{\mu s}
+![](https://github.com/aigora/twA109_1920-autopark/blob/master/Captura%20de%20pantalla%202020-03-23%20a%20las%2011.26.02.png)
 
 
 Es decir, el sonido tarda 29,2 microsegundos en recorrer un centímetro. Por tanto, podemos obtener la distancia a partir del tiempo entre la emisión y recepción del pulso mediante la siguiente ecuación.
