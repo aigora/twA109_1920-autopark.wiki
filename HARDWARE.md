@@ -54,7 +54,7 @@ Un sensor de velocidad es un tipo de tacómetro que se usa para medir la velocid
 
 
 
-A continuación se enseña el esquema básico de la conexión de los 4 encoders FC-03 al Arduino MEGA para un robot 4x4. Este esquema no se puede implementar en el Arduino UNO ya que solo tiene 2 pines con interrupciones. El Arduino MEGA tiene 6 pines con interrupciones, que son ; 2, 3, 18, 19, 20 y 21.
+A continuación se enseña el esquema básico de la conexión de los 4 encoders FC-03 (Módulo sensor de velocidad de infrarrojos) al Arduino MEGA para un robot 4x4. Este esquema no se puede implementar en el Arduino UNO ya que solo tiene 2 pines con interrupciones. El Arduino MEGA tiene 6 pines con interrupciones, que son ; 2, 3, 18, 19, 20 y 21.
 
 ![](https://4.bp.blogspot.com/-VipYfl2KAc4/V-eGTNAZUCI/AAAAAAAABvA/8CKGnbCDEw0oq-ZB4z4CKQgQMTscByjcQCPcB/s1600/04-Esquema_4_encoder_FC-03.jpg)
 
