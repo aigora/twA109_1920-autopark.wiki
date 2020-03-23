@@ -114,6 +114,7 @@ void setup(){
         debounce = micros(); // Almacena el tiempo para comprobar que no contamos el rebote que hay en la señal.
         pulses++;}  // Suma el pulso bueno que entra.
         else ; } 
+![](https://github.com/aigora/twA109_1920-autopark/blob/master/Captura%20de%20pantalla%202020-03-23%20a%20las%2011.41.13.png)
 
 
 (Fuente: http://androminarobot.blogspot.com/2016/07/en-este-tutorial-mostramos-como-usar-el.html  ,  https://www.electronicshub.org/interfacing-lm393-speed-sensor-with-arduino/   )
