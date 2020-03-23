@@ -36,6 +36,10 @@ Cuando el sensor detecta esta señal desde la membrana "T" emite un onda sonora,
 
 Cuando el sensor detecta los 8 pulsos calcula el tiempo que ha tardado desde que las ondas han salido del emisor hasta que las ha recibido el receptor. Una vez sabe el tiempo que ha tardado, desde el pin Echo emitirá una señal de 5 voltios con un ancho proporcional al tiempo calculado.
 
+![](https://github.com/aigora/twA109_1920-autopark/blob/master/Captura%20de%20pantalla%202020-03-23%20a%20las%2011.26.32.png)
+
+
+
 (Fuentes:  https://www.luisllamas.es/medir-distancia-con-arduino-y-sensor-de-ultrasonidos-hc-sr04/ ,  https://www.infootec.net/sensor-ultrasonidos-hc-sr04/   )
 
 
