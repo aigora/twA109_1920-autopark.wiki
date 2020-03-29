@@ -16,3 +16,7 @@ En este caso, cuando el automóvil pasa por el área de estacionamiento, se deti
 ## Aparcamiento en vertical (batería)
 
 Si los sensores en los costados miden al mismo tiempo más que la longitud del automóvil, el automóvil se detendrá. y gira 90 grados a la izquierda. Comienza a moverse hacia el área de estacionamiento. Mientras tanto, el sensor frontal realiza mediciones continuas y si el valor medido es inferior a 10 cm, el automóvil se detiene. Se completa el proceso de estacionamiento. 
+
+## Parte mecánica
+
+El sensor infrarrojo LM393 mide la velocidad del motor. Se va a encargar de medir el número de vueltas de las ruedas hasta llegar a estacionarse, esto garantizará el estacionamiento sin errores.
