@@ -1,8 +1,11 @@
 # Algoritmos del Sistema
-Si el valor medido por los dos sensores en el lado izquierdo del automóvil es inferior a 15 cm, comprende que hay una pared y avanza. Luego comienza a buscar el parque. Mientras avanza, los dos sensores en el costado realizan mediciones continuas y, como resultado de estas mediciones, ambos deben decidir cómo estacionar si su valor es mayor de 15 cm al mismo tiempo.
+
+Utilizaremos un algoritmo que resuelva como poder aparcar de dos maneras. Para estos casos, lo haremos de manera que se aparque el coche hacia su lado izquierdo.
+Si el valor medido por los dos sensores en el lado izquierdo del automóvil es inferior a 15 cm, comprende que hay una pared y avanza. Luego comienza a buscar el lugar de estacionamiento. Mientras avanza, los dos sensores en el costado realizan mediciones continuas y, como resultado de estas mediciones, ambos deben decidir cómo estacionar si su valor es mayor de 15 cm al mismo tiempo.
 
 ### Algoritmo de selección del método de estacionamiento
 -Caso 1: Si el valor medido es mayor que el ancho del automóvil y menor que la longitud del automóvil, operará el sistema de estacionamiento en paralelo.
+
 -Caso 2: Si el valor medido es mayor que la longitud del automóvil, el robot se estacionará en posición vertical.
 
 
