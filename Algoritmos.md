@@ -20,3 +20,6 @@ Si los sensores en los costados miden al mismo tiempo más que la longitud del a
 ## Parte mecánica
 
 El sensor infrarrojo LM393 mide la velocidad del motor. Se va a encargar de medir el número de vueltas de las ruedas hasta llegar a estacionarse, esto garantizará el estacionamiento sin errores.
+
+
+![](https://www.google.com/search?q=kit+arduino+coche&tbm=isch&sxsrf=ALeKk00WRE9ko44zXEk8lwsnef_RSbkGrg:1585512126109&source=lnms&sa=X&ved=0ahUKEwiX_cD4vMDoAhUqzYUKHa8EC3YQ_AUI6AEoAQ&biw=1249&bih=1292#imgrc=xWZ2higuFBSO2M)
