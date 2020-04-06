@@ -12,6 +12,7 @@ El modelo de decisión que comienza los procedimientos de estacionamiento se bas
 
 -Caso 3: Si el valor medido es más corto que los valores esperados, el automóvil se detendrá. 
 
+![](https://github.com/aigora/twA109_1920-autopark/blob/master/diagrama.png)
 
 
 ## Aparcamiento en paralelo (en línea)
@@ -28,10 +29,9 @@ Este método pertenece al caso 2 del aparatado de selección. Si los sensores en
 
 ## Algoritmo del sistema usando lógica difusa
 Los dos sensores en el lado izquierdo del automóvil entienden que la pared es 15 cm más pequeña que el valor medido y avanzan. Registra esto en la memoria. Los dos sensores en el borde miden continuamente, y cuando estos valores son los mismos que los valores resultantes, debe decidir cómo estacionar.
-Algoritmo de selección del método de estacionamiento
-  Caso 1: si el valor medido es mayor que el automóvil y menor que la longitud del automóvil, funcionará el sistema de estacionamiento en paralelo.
-  Caso 2: si el valor medido es mayor que la longitud del automóvil, el robot se estacionará verticalmente.
- Caso 3: si el valor medido es más corto que los valores esperados, el automóvil se detendrá.
+
+
+
 3.2.4 Reglas de salida de Fuzzy Logic
 El modelo de Decisión que comienza los procedimientos de estacionamiento se basa en tres premisas, dependiendo del espacio de estacionamiento disponible o la distancia entre automóviles (DBC):
 1. Si el espacio de estacionamiento es grande (más de 28 cm), se realizan movimientos de estacionamiento hacia adelante.
