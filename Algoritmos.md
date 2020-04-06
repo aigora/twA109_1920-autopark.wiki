@@ -6,14 +6,15 @@ Si el valor medido por los dos sensores en el lado izquierdo del automóvil es i
 ### Algoritmo de selección del método de estacionamiento
 El modelo de decisión que comienza los procedimientos de estacionamiento se basa en tres premisas, dependiendo del espacio de estacionamiento disponible o la distancia entre los automóviles:
 
--Caso 1: Si el valor medido es mayor que el ancho del automóvil y menor que la longitud del automóvil, operará el sistema de estacionamiento en paralelo.
+-Caso 1: Si el valor medido es mayor que el ancho del automóvil y menor que la longitud del automóvil (más de 28 cm), operará el sistema de estacionamiento en paralelo.
 
--Caso 2: Si el valor medido es mayor que la longitud del automóvil, el robot se estacionará en posición vertical.
+-Caso 2: Si el valor medido es mayor que la longitud del automóvil (más de 15 cm), el robot se estacionará en posición vertical.
 
--Caso 3: Si el valor medido es más corto que los valores esperados, el automóvil se detendrá. 
+-Caso 3: Pero si el espacio de estacionamiento es corto (menos de 15 cm), no se realiza ninguna acción. El automóvil se detendrá. 
 
 ![](https://github.com/aigora/twA109_1920-autopark/blob/master/diagrama.png)
 
+ 
 
 ## Aparcamiento en paralelo (en línea)
 
@@ -26,20 +27,6 @@ Diagrama de Flujo del algoritmo de aparcamiento en paralelo.
 ## Aparcamiento en vertical (batería)
 
 Este método pertenece al caso 2 del aparatado de selección. Si los sensores en los costados miden al mismo tiempo más que la longitud del automóvil, el automóvil se detendrá. y gira 90 grados a la izquierda. Comienza a moverse hacia el área de estacionamiento. Mientras tanto, el sensor frontal realiza mediciones continuas y si el valor medido es inferior a 10 cm, el automóvil se detiene. Se completa el proceso de estacionamiento. 
-
-## Algoritmo del sistema usando lógica difusa
-Los dos sensores en el lado izquierdo del automóvil entienden que la pared es 15 cm más pequeña que el valor medido y avanzan. Registra esto en la memoria. Los dos sensores en el borde miden continuamente, y cuando estos valores son los mismos que los valores resultantes, debe decidir cómo estacionar.
-
-
-
-3.2.4 Reglas de salida de Fuzzy Logic
-El modelo de Decisión que comienza los procedimientos de estacionamiento se basa en tres premisas, dependiendo del espacio de estacionamiento disponible o la distancia entre automóviles (DBC):
-1. Si el espacio de estacionamiento es grande (más de 28 cm), se realizan movimientos de estacionamiento hacia adelante.
-2. Si el espacio de estacionamiento es suficiente (más de 15 cm), se realizan movimientos de estacionamiento hacia atrás.
-3. Pero si el espacio de estacionamiento es corto (menos de 15 cm), no se realiza ninguna acción.
-
-
-
 
 
 
