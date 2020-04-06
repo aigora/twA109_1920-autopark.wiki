@@ -14,7 +14,7 @@ Si el valor medido por los dos sensores en el lado izquierdo del automóvil es i
 En este caso, cuando el automóvil pasa por el área de estacionamiento, se detiene cuando los dos sensores en el costado vuelven a ver la pared. El regresa un poco. y gira 45 grados a la derecha. Mientras se mueve hacia atrás, el sensor trasero toma medidas, ingresa al área de estacionamiento y comienza a girar hacia la izquierda. Durante el movimiento a la izquierda, los sensores en los bordes miden continuamente y continúan girando a la izquierda hasta que el valor medido por los dos sensores sea igual entre sí. Cuando es igual, se detiene. El sensor frontal mide y avanza hasta que mide menos de 10 cm. y se detiene si mide menos de 10 cm. y termina de estacionamiento.
 
 
-![](https://github.com/aigora/twA109_1920-autopark/blob/master/DIAGRAMAINFOR.png)
+![]https://github.com/aigora/twA109_1920-autopark/blob/master/DIAGRAMAINFOR.png
 
 
 ## Aparcamiento en vertical (batería)
