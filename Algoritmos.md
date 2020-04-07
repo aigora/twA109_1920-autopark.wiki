@@ -19,7 +19,7 @@ El modelo de decisión que comienza los procedimientos de estacionamiento se bas
 ## Aparcamiento en paralelo (en línea)
 
 Este es el caso 1 del apartado anterior.                                                                                    
-En este tipo de maniobra el automóvil detecta el área de estacionamiento y se detiene cuando los dos sensores en el costado vuelven a ver la pared. El coche regresa un poco y gira 45 grados a la derecha. Mientras se mueve hacia atrás, el sensor trasero toma medidas y cuando ingresa en el área de estacionamiento gira hacia la izquierda . Durante el movimiento a la izquierda, los sensores en los bordes miden continuamente y continúan girando a la izquierda hasta que el valor medido por los dos sensores sea igual entre sí. Cuando es igual, se detiene. Finalmente el sensor frontal mide y avanza hasta que mide menos de 10 cm y se detiene. 
+En este tipo de maniobra el automóvil detecta el área de estacionamiento y se detiene cuando los dos sensores en el costado vuelven a ver la pared. El coche regresa un poco y gira 45 grados a la derecha. Mientras se mueve hacia atrás, el sensor trasero toma medidas y cuando ingresa en el área de estacionamiento gira hacia la izquierda . Durante el movimiento a la izquierda, los sensores en los bordes miden continuamente y continúan girando a la izquierda hasta que el valor medido por los dos sensores sea igual entre sí. Cuando es igual, se detiene. Finalmente el sensor frontal mide y avanza hasta que mide menos de 10 cm y se detiene.                                                                                     
 El estacionamiento ha terminado.
 
 
