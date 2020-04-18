@@ -11,25 +11,36 @@ if (val == LOW) {
   
 current_status = 0; 
 }
+
 else {  
+
 current_status = 1; 
+
 }  
 if(current_status != previous_situation) 
 { 
-if(current_status == 1) 
+
+if(current_status == 1)
 { 
+
 counter = counter + 1; 
+
 Serial.println(counter); 
+
 i = i+1; 
 } 
 else 
 { 
+
 i = i ; 
+
 } 
 previous_situation = current_status;  
 } 
+
 if (i == saydir) 
 { 
+
 motor_izq_del.run(RELEASE); 
 motor_der_del.run(RELEASE);
 motor_izq_tras.run(RELEASE); 
