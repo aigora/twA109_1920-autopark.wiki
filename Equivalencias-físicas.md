@@ -47,6 +47,6 @@ Una vez tenemos los centímetros que debemos de recorrer con una rueda, sólo qu
 Al despejar tendríamos:                                                                                                
 X_Rotaciones_Giro = X_Arco / 6,5π                                                                                      
                                                                                                                           
-Una vez sabemos las rotaciones nos queda ver cual es la potencia equivalente de los motores a estas rotaciones. 
+Una vez sabemos las rotaciones necesitamos se puede saber el tiempo gracias a que las revoluciones por minuto del motor son un dato. 
 
                           
