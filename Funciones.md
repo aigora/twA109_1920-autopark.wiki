@@ -1,9 +1,12 @@
 # Función contador:
 void say(int saydir) 
 { 
+
 for (int i = 0 ;i<= saydir; i+1) 
 { 
-val = digitalRead(signal_pin); 
+
+val = digitalRead(signal_pin);
+ 
 if (val == LOW) { 
   
 current_status = 0; 
