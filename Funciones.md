@@ -38,80 +38,93 @@ i = i ;
 previous_situation = current_status;  
 } 
 
-if (i == saydir) 
-{ 
-
-motor_izq_del.run(RELEASE); 
-motor_der_del.run(RELEASE);
-motor_izq_tras.run(RELEASE); 
-motor_der_tras.run(RELEASE); 
-} 
-} 
+if (i == saydir)                                                                                   
+{                                                                                                                     
+                                                                                                                     
+motor_izq_del.run(RELEASE);                                                                                                   
+motor_der_del.run(RELEASE);                                                                                       
+motor_izq_tras.run(RELEASE);                                                                                  
+motor_der_tras.run(RELEASE);                                                                                       
+}                                                                                        
+}                                                                                                             
+}                                                                                                                        
+                                                                                                                 
+# Función configuración de los motores:                                                                                 
+void motor_pinSetup()                                                                                                  
+{                                                                                                                        
+motor_izq_del.run(RELEASE);                                                                                    
+motor_der_del.run(RELEASE);                                                                                      
+motor_izq_tras.run(RELEASE);                                                                                             
+motor_der_tras.run(RELEASE);                                                                                           
 }
 
-# Función configuración de los motores:
-void motor_pinSetup() 
-{ 
-motor_izq_del.run(RELEASE); 
-motor_der_del.run(RELEASE);
-motor_izq_tras.run(RELEASE); 
-motor_der_tras.run(RELEASE); 
-}
+
+                                                                                                                       
 # Función movimiento del robot:
-void Robot_Movement(byte motor, byte spd) 
-{ 
-if (motor == forward) 
-{ 
-motor_izq_del.setSpeed(spd); 
-motor_der_del.setSpeed(spd); 
-motor_izq_tras.setSpeed(spd); 
-motor_der_tras.setSpeed(spd); 
-motor_izq_del.run(FORWARD); 
-motor_der_del.run(FORWARD); 
-motor_izq_tras.run(FORWARD); 
-motor_der_tras.run(FORWARD); 
-} 
-if (motor == backward) 
-{ 
-motor_izq_del.setSpeed(spd); 
-motor_der_del.setSpeed(spd); 
-motor_izq_tras.setSpeed(spd); 
-motor_der_tras.setSpeed(spd); 
-motor_izq_del.run(BACKWARD); 
-motor_der_del.run(BACKWARD); 
-motor_izq_tras.run(BACKWARD); 
-motor_der_tras.run(BACKWARD); 
-} 
-if (motor == left) 
-{
-motor_izq_del.setSpeed(spd); 
-motor_der_del.setSpeed(spd); 
-motor_izq_tras.setSpeed(spd); 
-motor_der_tras.setSpeed(spd); 
-motor_izq_del.run(BACKWARD); 
-motor_der_del.run(FORWARD); 
-motor_izq_tras.run(BACKWARD); 
-motor_der_tras.run(FORWARD); 
-} 
-if (motor == right) 
-{ 
-motor_izq_del.setSpeed(spd); 
-motor_der_del.setSpeed(spd); 
-motor_izq_tras.setSpeed(spd); 
-motor_der_tras.setSpeed(spd); 
-motor_izq_del.run(FORWARD); 
-motor_der_del.run(BACKWARD); 
-motor_izq_tras.run(FORWARD); 
-motor_der_tras.run(BACKWARD);  
-} 
-}
+
+
+void Robot_Movement(byte motor, byte spd)                                                                                                                                                                        
+{                                                                                                             
+if (motor == forward)                                                                                                
+{                                                                                                                       
+motor_izq_del.setSpeed(spd);                                                                                          
+motor_der_del.setSpeed(spd);                                                                                          
+motor_izq_tras.setSpeed(spd);                                                                                          
+motor_der_tras.setSpeed(spd);                                                                                          
+motor_izq_del.run(FORWARD);                                                                                          
+motor_der_del.run(FORWARD);                                                                                          
+motor_izq_tras.run(FORWARD);                                                                                          
+motor_der_tras.run(FORWARD);                                                                                          
+}                                                                                          
+if (motor == backward)                                                                                          
+{                                                                                          
+motor_izq_del.setSpeed(spd);                                                                                          
+motor_der_del.setSpeed(spd);                                                                                          
+motor_izq_tras.setSpeed(spd);                                                                                          
+motor_der_tras.setSpeed(spd);                                                                                          
+motor_izq_del.run(BACKWARD);                                                                                          
+motor_der_del.run(BACKWARD);                                                                                          
+motor_izq_tras.run(BACKWARD);                                                                                          
+motor_der_tras.run(BACKWARD);                                                                                          
+}                                                                                          
+if (motor == left)                                                                                          
+{                                                                                         
+motor_izq_del.setSpeed(spd);                                                                                          
+motor_der_del.setSpeed(spd);                                                                                          
+motor_izq_tras.setSpeed(spd);                                                                                          
+motor_der_tras.setSpeed(spd);                                                                                          
+motor_izq_del.run(BACKWARD);                                                                                          
+motor_der_del.run(FORWARD);                                                                                          
+motor_izq_tras.run(BACKWARD);                                                                                          
+motor_der_tras.run(FORWARD);                                                                                          
+}                                                                                          
+if (motor == right)                                                                                          
+{                                                                                          
+motor_izq_del.setSpeed(spd);                                                                                          
+motor_der_del.setSpeed(spd);                                                                                          
+motor_izq_tras.setSpeed(spd);                                                                                          
+motor_der_tras.setSpeed(spd);                                                                                                                                                                                   
+motor_izq_del.run(FORWARD);                                                                                          
+motor_der_del.run(BACKWARD);                                                                                          
+motor_izq_tras.run(FORWARD);                                                                                          
+motor_der_tras.run(BACKWARD);                                                                                           
+}                                                                                          
+}                                                                                         
+
+
 
 # Función parar:
-void Robot_Stop() 
-{ 
-motor_izq_del.run(RELEASE); 
-motor_der_del.run(RELEASE);
-motor_izq_tras.run(RELEASE); 
-motor_der_tras.run(RELEASE); 
-}
+
+
+
+void Robot_Stop()                                                                                          
+{                                                                                          
+motor_izq_del.run(RELEASE);                                                                                          
+motor_der_del.run(RELEASE);                                                                                         
+motor_izq_tras.run(RELEASE);                                                                                          
+motor_der_tras.run(RELEASE);                                                                                          
+}                                                                                         
+# Funciones Arduino:
+void setup()
+void loop() 
 
