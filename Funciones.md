@@ -125,6 +125,6 @@ motor_izq_tras.run(RELEASE);
 motor_der_tras.run(RELEASE);                                                                                          
 }                                                                                         
 # Funciones Arduino:
-void setup()
-void loop() 
+void setup()                                                                                                       
+void loop()                                                                                                           
 
