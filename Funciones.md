@@ -128,3 +128,6 @@ motor_der_tras.run(RELEASE);
 void setup()                                                                                                       
 void loop()                                                                                                           
 
+
+***
+> _Las funciones restantes se irán realizando a medida que podamos hacer pruebas con el hardware_
