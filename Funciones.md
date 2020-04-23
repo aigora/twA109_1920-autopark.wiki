@@ -25,27 +25,27 @@ if(current_status == 1)
 
 counter = counter + 1; 
 
-Serial.println(counter); 
+Serial.println(counter);                                                                                     
 
-i = i+1; 
-} 
-else 
-{ 
+i = i+1;                                                                                     
+}                                                                                                                                                                         
+else                                                                                                                                                                         
+{                                                                                     
 
-i = i ; 
+i = i ;                                                                                     
 
-} 
-previous_situation = current_status;  
-} 
+}                                                                                     
+previous_situation = current_status;                                                                                      
+}                                                                                     
 
-if (i == saydir)                                                                                   
-{                                                                                                                     
+if (i == saydir)                                                                                                                                                                       
+{                                                                                                                                                                                                         
                                                                                                                      
-motor_izq_del.run(RELEASE);                                                                                                   
-motor_der_del.run(RELEASE);                                                                                       
-motor_izq_tras.run(RELEASE);                                                                                  
-motor_der_tras.run(RELEASE);                                                                                       
-}                                                                                        
+motor_izq_del.run(RELEASE);                                                                                                                                                                                       
+motor_der_del.run(RELEASE);                                                                                                                                                                           
+motor_izq_tras.run(RELEASE);                                                                                                                                                                      
+motor_der_tras.run(RELEASE);                                                                                                                                                                           
+}                                                                                                                                                                            
 }                                                                                                             
 }                                                                                                                        
                                                                                                                  
