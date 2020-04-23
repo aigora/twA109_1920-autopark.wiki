@@ -9,18 +9,18 @@ val = digitalRead(signal_pin);
  
 if (val == LOW) { 
   
-current_status = 0; 
+situacion_actual = 0; 
 }
 
 else {  
 
-current_status = 1; 
+situacion_actual = 1; 
 
 }  
-if(current_status != previous_situation) 
+if(situacion_actual != situacion_anterior) 
 { 
 
-if(current_status == 1)
+if(situacion_actual == 1)
 { 
 
 counter = counter + 1; 
@@ -35,7 +35,7 @@ else
 i = i ;                                                                                     
 
 }                                                                                     
-previous_situation = current_status;                                                                                      
+situacion_anterior= situacion_actual;                                                                                      
 }                                                                                     
 
 if (i == saydir)                                                                                                                                                                       
@@ -65,7 +65,7 @@ motor_der_tras.run(RELEASE);
 
 void Robot_Movement(byte motor, byte spd)                                                                                                                                                                        
 {                                                                                                             
-if (motor == forward)                                                                                                
+if (motor == adelante)                                                                                                
 {                                                                                                                       
 motor_izq_del.setSpeed(spd);                                                                                          
 motor_der_del.setSpeed(spd);                                                                                          
@@ -76,7 +76,7 @@ motor_der_del.run(FORWARD);
 motor_izq_tras.run(FORWARD);                                                                                          
 motor_der_tras.run(FORWARD);                                                                                          
 }                                                                                          
-if (motor == backward)                                                                                          
+if (motor == atras)                                                                                          
 {                                                                                          
 motor_izq_del.setSpeed(spd);                                                                                          
 motor_der_del.setSpeed(spd);                                                                                          
@@ -87,7 +87,7 @@ motor_der_del.run(BACKWARD);
 motor_izq_tras.run(BACKWARD);                                                                                          
 motor_der_tras.run(BACKWARD);                                                                                          
 }                                                                                          
-if (motor == left)                                                                                          
+if (motor == izq)                                                                                          
 {                                                                                         
 motor_izq_del.setSpeed(spd);                                                                                          
 motor_der_del.setSpeed(spd);                                                                                          
@@ -98,7 +98,7 @@ motor_der_del.run(FORWARD);
 motor_izq_tras.run(BACKWARD);                                                                                          
 motor_der_tras.run(FORWARD);                                                                                          
 }                                                                                          
-if (motor == right)                                                                                          
+if (motor == der)                                                                                          
 {                                                                                          
 motor_izq_del.setSpeed(spd);                                                                                          
 motor_der_del.setSpeed(spd);                                                                                          
