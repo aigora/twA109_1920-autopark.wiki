@@ -243,20 +243,8 @@ Parar_Robot();
 delay(500);                                                                                                                           
 estado_aparcamiento  = 7;                                                                                                                           
 }                                                                                                                           
-}    
-                                                                                                                       
-void setup()
-{                                                                                                                           
-Serial.begin(9600);                                                                                                                           
-attachInterrupt(5, say, CHANGE);                                                                                                                           
-pinMode (signal_pin, INPUT);                                                                                                                             
-motor_pinSetup();                                                                                                                           
-} 
-                                                                                                                          
-void loop()
-{                                                                                                                           
-Park_bul();
 }                                                                                                                           
+                                                                                                                                                                                                                                                   
 
 ## Función parar:
 
@@ -270,5 +258,15 @@ Motor_tras_der.run(RELEASE);
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              
 ## Funciones Arduino:
 
-void setup()                                                                                                       
-void loop()                                                                                                           
+void setup()                                
+{                                                                                                                           
+Serial.begin(9600);                                                                                                                           
+attachInterrupt(5, say, CHANGE);                                                                                                                           
+pinMode (signal_pin, INPUT);                                                                                                                             
+motor_pinSetup();                                                                                                                           
+}                                                                                                       
+
+void loop()                            
+{                                                                                                                           
+Park_bul();                                                  
+}                                                                                                           
