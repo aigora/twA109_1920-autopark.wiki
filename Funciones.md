@@ -117,13 +117,14 @@ motor_der_tras.run(BACKWARD);
 
 
 
-void Robot_Stop()                                                                                          
-{                                                                                          
-motor_izq_del.run(RELEASE);                                                                                          
-motor_der_del.run(RELEASE);                                                                                         
-motor_izq_tras.run(RELEASE);                                                                                          
-motor_der_tras.run(RELEASE);                                                                                          
-}                                                                                         
+void parar_Robot()
+{
+Motor_del_izq.run(RELEASE);
+Motor_del_der.run(RELEASE);
+Motor_tras_izq.run(RELEASE);
+Motor_tras_der.run(RELEASE);
+}       
+                                                                             
 # Funciones Arduino:
 void setup()                                                                                                       
 void loop()                                                                                                           
