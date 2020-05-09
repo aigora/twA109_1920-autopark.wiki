@@ -197,8 +197,7 @@ estado_aparcamiento  = 5;
 if(estado_aparcamiento  == 5)                                                                                                                           
 {                                                                                                                           
 Movimiento_Robot(retroceder,120);                                                                                                                           
-long Sensor_tras = 
-ultrasonic_tras.Ranging(CM);                                                                                                                           
+long Sensor_tras = ultrasonic_tras.Ranging(CM);                                                                                                                           
 Serial.println(Sensor_tras);                                                                                                                           
 if(Sensor_tras>0 &&Sensor_tras<= 13)                                                                                                                           
 {                                                                                                                           
