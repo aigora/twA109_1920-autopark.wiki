@@ -6,7 +6,6 @@ Tras consultar los materiales que necesitamos, pedimos nuestros componentes a tr
 
 ![](https://github.com/aigora/twA109_1920-autopark/blob/master/Foto_PiezasRobot.jpg )
 ![](https://github.com/aigora/twA109_1920-autopark/blob/master/Foto_PiezasRobot(2).jpg)
-
 Como se puede observar, el montaje es muy sencillo, colocamos cada 
 
 
