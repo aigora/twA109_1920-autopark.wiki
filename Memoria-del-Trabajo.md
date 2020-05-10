@@ -14,6 +14,7 @@ Como se puede observar, el montaje es muy sencillo. Colocamos cada
 
 
 ### PARTE 2
+Comprobamos que todas las partes queden aseguradas 
 
 
 ### PARTE 3
