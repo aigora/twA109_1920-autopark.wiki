@@ -7,7 +7,7 @@ Tras consultar los materiales que necesitamos, pedimos nuestros componentes a tr
 ![](https://github.com/aigora/twA109_1920-autopark/blob/master/Foto_PiezasRobot(2).jpg )
 ![](https://github.com/aigora/twA109_1920-autopark/blob/master/Foto_RobotSold.JPG )
                                                                       
-Como se puede observar, el montaje no tiene ninguna complicación. Colocamos cada pieza en su lugar y soldamos los motores con estaño. Posteriormente, colocamos la placa de Arduino Mega al robot y hacemos las conexiones explicadas en las anteriores páginas (véase "[Diagrama del circuito](https://github.com/aigora/twA109_1920-autopark/wiki/Diagrama-del-circuito)" )
+Como se puede observar, el montaje no tiene ninguna complicación. Colocamos cada pieza en su lugar y soldamos los cables a las conexiones de los motores con estaño. Posteriormente, colocamos la placa de Arduino Mega al robot y hacemos las conexiones explicadas en las anteriores páginas (véase "[Diagrama del circuito](https://github.com/aigora/twA109_1920-autopark/wiki/Diagrama-del-circuito)" )
 
 ![](https://github.com/aigora/twA109_1920-autopark/blob/master/Foto_RobotArd1.jpg )
 
