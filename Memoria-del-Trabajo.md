@@ -26,7 +26,7 @@ El siguiente programa sirve para probar los motores:
 
 Este siguiente codigo para el sensor ultrasonido:
 
-![ProbSensUltra](https://github.com/aigora/twA109_1920-autopark/blob/master/ProbSensores.png)
+![ProbSenUltra](https://github.com/aigora/twA109_1920-autopark/blob/master/ProbSensUltra.png)
 
 
 Y este último para el LM393:
