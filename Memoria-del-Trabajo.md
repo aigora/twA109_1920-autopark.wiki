@@ -2,12 +2,12 @@
 
 
 ### PARTE 1
-Tras consultar los materiales que necesitamos, pedimos nuestros componentes a través de internet (vía Amazon) y empezamos a montar el robot. Necesitaremos además de lo pedido un detornillador y un soldador.
+Tras consultar los materiales que necesitamos, pedimos nuestros componentes a través de internet (vía Amazon) y empezamos a montar el robot. Necesitaremos además de lo pedido un destornillador y un soldador.
 
 ![](https://github.com/aigora/twA109_1920-autopark/blob/master/Foto_PiezasRobot(2).jpg )
 ![](https://github.com/aigora/twA109_1920-autopark/blob/master/Foto_RobotSold.JPG )
                                                                       
-Como se puede observar, el montaje no tiene ninguna complicación. Colocamos cada pieza en su lugar y soldamos los motores con estaño. Posteriormente, colocamos la placa de Arduino Mega al robot y hacemos las conexiones explicadas en las anteriores páginas (véase "" )
+Como se puede observar, el montaje no tiene ninguna complicación. Colocamos cada pieza en su lugar y soldamos los motores con estaño. Posteriormente, colocamos la placa de Arduino Mega al robot y hacemos las conexiones explicadas en las anteriores páginas (véase "[Diagrama del circuito](https://github.com/aigora/twA109_1920-autopark/wiki/Diagrama-del-circuito)" )
 
 ![](https://github.com/aigora/twA109_1920-autopark/blob/master/Foto_RobotArd1.jpg )
 
