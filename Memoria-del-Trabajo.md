@@ -24,6 +24,8 @@ El siguiente programa sirve para probar los motores:
 ![ProbMotoresIMG](https://github.com/aigora/twA109_1920-autopark/blob/master/ProbMotores.png)
 
 
+![](https://github.com/aigora/twA109_1920-autopark/blob/master/0ABE3CE9-D04A-4CCB-9876-85D5644B93C0.mp4)
+
 Este siguiente codigo para el sensor ultrasonido:
 
 ![ProbSenUltra](https://github.com/aigora/twA109_1920-autopark/blob/master/ProbSensUltra.png)
@@ -38,3 +40,4 @@ Como vemos que funcionan sin problema, empezamos a trabajar en el aparcamiento.
 
 ### PARTE 3
 
+En esta parte, empezamos a configurar el código del aparcamiento, y para ello, utilizaremos las [Funciones del Código](https://github.com/aigora/twA109_1920-autopark/wiki/Funciones) y los [Algoritmos del Sistema](https://github.com/aigora/twA109_1920-autopark/wiki/Algoritmos)
