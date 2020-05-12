@@ -41,5 +41,4 @@ El sensor infrarrojo LM393 mide la velocidad del motor. Se va a encargar de medi
 En cuanto a los sensores de ultrasonido se encargar de medir las distintas distancias, para realizar la maniobra, el coche dispondrá de dos en la parte izquierda, uno delante y otro detrás.
 
 
-
-![](https://github.com/aigora/twA109_1920-autopark/blob/master/kisspng-robot-car-arduino-bluetooth-smart-robot-5ada8680c46458.4882691815242707208044.png)
+![](https://github.com/aigora/twA109_1920-autopark/blob/master/fotos/IMG_2215.JPG)
