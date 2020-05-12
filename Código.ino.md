@@ -2,3 +2,4 @@ El código necesario para la ejecución de nuestro proyecto es el siguiente:
 [CÓDIGO.INO](https://github.com/aigora/twA109_1920-autopark/blob/master/C_DIGO_COCHE/C_DIGO_COCHE.ino)
 
 ***
+![](https://github.com/aigora/twA109_1920-autopark/blob/master/fotos/IMG_2215.JPG)
