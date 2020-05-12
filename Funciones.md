@@ -155,7 +155,7 @@ delay(500);
 estado_aparcamiento  = 10;                                                                                                                           
 Serial.println(estado_aparcamiento );                                                                                                                           
 }                                                                                                                           
-if((Sensor_der>= limite_minimo)&&(Sensor_tras_der>= limite_minimo)&&(estado_aparcamiento  == 2))                                                                                                                           
+if((Sensor_der<= limite_minimo)&&(Sensor_tras_der<= limite_minimo)&&(estado_aparcamiento  == 2))                                                                                                                           
 {                                                                                                                           
 // Decision Aparcamiento En Paralelo                                                                                                                            
 estado_aparcamiento  = 3;                                                                                                                            
