@@ -3,3 +3,5 @@ El código necesario para la ejecución de nuestro proyecto es el siguiente:
 
 ***
 ![](https://github.com/aigora/twA109_1920-autopark/blob/master/fotos/IMG_2215.JPG)
+
+![](https://github.com/aigora/twA109_1920-autopark/blob/master/fotos/IMG_2216.JPG)
