@@ -31,7 +31,8 @@ Este siguiente codigo para el sensor ultrasonido:  [Midiendo Distancias](https:/
 ![ProbSenUltra](https://github.com/aigora/twA109_1920-autopark/blob/master/ProbSensUltra.png)
 
 
-Y este último para el LM393:
+Y este último para el LM393: 
+[Activación de optointerruptor/sensor de velodidad/LM393](https://github.com/aigora/twA109_1920-autopark/blob/master/optointerruptor_activado/optointerruptor_activado.ino)
 
 ![ProbLM393](https://github.com/aigora/twA109_1920-autopark/blob/master/ProbLM393.png)
 
