@@ -17,6 +17,8 @@ Ultrasonic                                                                      
 #define retroceder 3 //comando marcha atrás                                                                                                                                                                                                                                          
 #define limite_minimo 15 //ancho del coche (cm)                                                                                                                     
 #define limite_minimo1 28 //largo del coche (cm)                                                                                                                     
+
+## Variables necesarias para un correcto funcionamiento
 byte estado_aparcamiento  = 0; //estado del aparcamiento                                                                                                                       
 int signal_pin = 21; //señal de velocidad                                                                                                                     
 volatile int val;                                                                                                                                                                                                                                          
