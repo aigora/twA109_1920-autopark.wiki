@@ -43,4 +43,4 @@ Como vemos que funcionan sin problema, empezamos a trabajar en el aparcamiento.
 
 ### PARTE 3
 
-En esta parte, empezamos a configurar el código del aparcamiento, y para ello, utilizaremos las [Funciones del Código](https://github.com/aigora/twA109_1920-autopark/wiki/Funciones) y los [Algoritmos del Sistema](https://github.com/aigora/twA109_1920-autopark/wiki/Algoritmos)
+En esta parte, empezamos a configurar el código del aparcamiento, y para ello, utilizaremos las [Funciones del Código](https://github.com/aigora/twA109_1920-autopark/wiki/Funciones) y los [Algoritmos del Sistema](https://github.com/aigora/twA109_1920-autopark/wiki/Algoritmos) junto con el [Diagrama del Circuito](https://github.com/aigora/twA109_1920-autopark/wiki/Diagrama-del-circuito) para saber las distintas conexiones a la hora de la configuración del códido.
