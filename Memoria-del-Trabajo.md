@@ -26,6 +26,7 @@ El siguiente programa sirve para probar los motores:
 
 
 Este siguiente codigo para el sensor ultrasonido:
+Midiendo Distancias
 
 ![ProbSenUltra](https://github.com/aigora/twA109_1920-autopark/blob/master/ProbSensUltra.png)
 
