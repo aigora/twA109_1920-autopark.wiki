@@ -24,13 +24,14 @@ El siguiente programa sirve para probar los motores:
 
 ![ProbMotoresIMG](https://github.com/aigora/twA109_1920-autopark/blob/master/ProbMotores.png)
 
-[VIDEO PROBANDO MOTOR](https://www.youtube.com/watch?v=cYzBZb_9_Lw&feature=youtu.be)
+Aquí tenemos un[VIDEO PROBANDO MOTOR](https://www.youtube.com/watch?v=cYzBZb_9_Lw&feature=youtu.be)
 
-Este siguiente codigo para el sensor ultrasonido:  [Midiendo Distancias](https://github.com/aigora/twA109_1920-autopark/blob/master/probando_Sensores_ultrasonido/probando_Sensores_ultrasonido.ino)
+Este siguiente código para el sensor ultrasonido:  [Midiendo Distancias](https://github.com/aigora/twA109_1920-autopark/blob/master/probando_Sensores_ultrasonido/probando_Sensores_ultrasonido.ino)
 
 
 ![ProbSenUltra](https://github.com/aigora/twA109_1920-autopark/blob/master/ProbSensUltra.png)
 
+Probando los [SENSORES  ULTRASONIDO](https://www.youtube.com/watch?v=Trv4_HIxaJ8&feature=youtu.be)
 
 Y este último para el LM393:                                                                                         
 [Activación de optointerruptor/sensor de velodidad/LM393](https://github.com/aigora/twA109_1920-autopark/blob/master/optointerruptor_activado/optointerruptor_activado.ino)                                             
@@ -38,6 +39,8 @@ Y este último para el LM393:
 [Probando sensor LM393 con motor conectado](https://github.com/aigora/twA109_1920-autopark/blob/master/Lm393_con_shield_conectado/Lm393_con_shield_conectado.ino)                                                                
 
 ![ProbLM393](https://github.com/aigora/twA109_1920-autopark/blob/master/ProbLM393.png)
+
+Vídeo mostrando [CÓDIGO LM393](https://www.youtube.com/watch?v=6m8hd2i9JF4&feature=youtu.be)
 
 Como vemos que funcionan sin problema, empezamos a trabajar en el aparcamiento.
 
