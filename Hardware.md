@@ -87,6 +87,6 @@ El Arduino Mega 2560 es una placa microcontroladora basada en el ATmega2560 . Ti
 L293D es un conductor monolítico integrado, de alto voltaje y alta corriente, de 4 canales. Básicamente esto significa que usando este chip se pueden impulsar motores de corriente continua con fuente de alimentación de hasta 36 voltios, y el chip puede suministrar una corriente máxima de 600mA por canal.  El chip L293D también se conoce como un tipo de H-Bridge. El H-Bridge es típicamente un circuito eléctrico que permite aplicar un voltaje a través de una carga en cualquier dirección a una salida, por ejemplo, un motor.                                                                      
 En nuestro caso se encargará de controlar los cuatro motores de corriente continua.
                                                                                                     
-                                                                                                         
+ ![](https://github.com/aigora/twA109_1920-autopark/blob/master/Anotaci%C3%B3n%202020-05-13%20115507.png)                                                                                                        
 
 
