@@ -53,16 +53,19 @@ Un sensor de velocidad es un tipo de tacómetro que se usa para medir la velocid
 
 
 
-A continuación se enseña el esquema básico de la conexión de los 4 encoders FC-03 (Módulo sensor de velocidad de infrarrojos) al Arduino MEGA para un robot 4x4. Este esquema no se puede implementar en el Arduino UNO ya que solo tiene 2 pines con interrupciones. El Arduino MEGA tiene 6 pines con interrupciones, que son ; 2, 3, 18, 19, 20 y 21.
+A continuación se enseña el esquema básico de la conexión de los 4 encoders FC-03 (Módulo sensor de velocidad de infrarrojos) al Arduino MEGA para un robot 4x4. Este esquema no se puede implementar en el Arduino UNO ya que solo tiene 2 pines con interrupciones. El Arduino MEGA tiene 6 pines con interrupciones, que son ; 2, 3, 18, 19, 20 y 21.           
+En la siguiente imagen se puede ver el diagrama con cuatro sensores, uno por rueda, pero nosotros utilizaremos uno, dado que todos los motores queremos que giren a la misma velocidad.
 
 ![](https://4.bp.blogspot.com/-VipYfl2KAc4/V-eGTNAZUCI/AAAAAAAABvA/8CKGnbCDEw0oq-ZB4z4CKQgQMTscByjcQCPcB/s1600/04-Esquema_4_encoder_FC-03.jpg)
 
 
-La rueda del codificador (rueda con agujeros como se muestra en la imagen) se fija al motorreductor y se coloca en la ranura del sensor. Como la rueda está fijada al motor, una rotación del motor implica una rotación de la rueda.
+La rueda del codificador (rueda con agujeros como se muestra en la imagen) se fija al optointerruptor y se coloca en la ranura del sensor. Como la rueda está fijada al motor, una rotación del motor implica una rotación de la rueda.
 
-Al llegar al sensor, el LED infrarrojo y el transistor de foto NPN se colocan directamente uno frente al otro. Cuando no hay ningún objeto en la ranura, la luz del LED infrarrojo siempre cae sobre el Transistor de fotos.
+Al llegar al sensor, el LED infrarrojo y el transistor NPN se colocan directamente uno frente al otro. Cuando no hay ningún objeto en la ranura, la luz del LED infrarrojo siempre cae sobre el transistor.
 
-Ahora, como he mencionado, la rueda tiene 20 agujeros, por lo que cada vez que la rueda gira una vez, la luz infrarroja del LED IR se obstruye por 20 veces para que no caiga en el transistor de fotos.
+Ahora, como he mencionado, la rueda tiene 20 agujeros, por lo que cada vez que la rueda gira una vez, la luz infrarroja del LED IR se obstruye por 20 veces para que no caiga en el transistor de fotos.                                         
+                                                                                                                 
+El funcionamiento básico de este sensor es el siguiente: Si se pasa algo entre la ranura del sensor, crea un pulso digital en el pin D0. Este pulso va de 0V a 5V y es una señal digital TTL. Entonces con Arduino podemos leer este pulso.
 
 
 En el siguiente ["sketch"](https://github.com/aigora/twA109_1920-autopark/blob/master/Lm393/Lm393.ino) de Arduino se soluciona el problema de los rebotes en los pulsos digitales del encoder. Con la función "counter" del "sketch". Esta función se activa por medio de una interrupción en el pin 2 de Arduino, cuando se detecta la rampa de subida del pulso. Para no contar los rebotes la función primero lee la rampa de subida, luego comprueba que ha pasado unos 500 micro-segundos desde la última lectura de un pulso y luego vuelve a leer la señal del pin 2 para verificar que aún se esta leyendo el pulso entrante. Si todo esto se cumple se cuenta el pulso como bueno. De esta manera evitamos leer los rebotes que se generan al inicio del pulso y al final.
