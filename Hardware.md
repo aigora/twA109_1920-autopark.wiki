@@ -67,11 +67,11 @@ Ahora, como he mencionado, la rueda tiene 20 agujeros, por lo que cada vez que l
 
 
 En el siguiente "sketch" de Arduino se soluciona el problema de los rebotes en los pulsos digitales del encoder. Con la función "counter" del "sketch". Esta función se activa por medio de una interrupción en el pin 2 de Arduino, cuando se detecta la rampa de subida del pulso. Para no contar los rebotes la función primero lee la rampa de subida, luego comprueba que ha pasado unos 500 micro-segundos desde la última lectura de un pulso y luego vuelve a leer la señal del pin 2 para verificar que aún se esta leyendo el pulso entrante. Si todo esto se cumple se cuenta el pulso como bueno. De esta manera evitamos leer los rebotes que se generan al inicio del pulso y al final.
-Esta solució es correcta si no queremos poner un condensador. Pero estamos enviado a Arduino señales buenas y señales malas. lo que provoca más interrupciones de las realmente necesarias.
+Esta solució es correcta si no queremos poner un condensador. Pero estamos enviando a Arduino señales buenas y señales malas. lo que provoca más interrupciones de las realmente necesarias.
 
 
 
-![](https://github.com/aigora/twA109_1920-autopark/blob/master/Captura%20de%20pantalla%202020-03-23%20a%20las%2011.41.13.png)
+
 
 
 (Fuente: http://androminarobot.blogspot.com/2016/07/en-este-tutorial-mostramos-como-usar-el.html  ,  https://www.electronicshub.org/interfacing-lm393-speed-sensor-with-arduino/   )                                             
