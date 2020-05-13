@@ -66,6 +66,7 @@ Al llegar al sensor, el LED infrarrojo y el transistor NPN se colocan directamen
 Ahora, como he mencionado, la rueda tiene 20 agujeros, por lo que cada vez que la rueda gira una vez, la luz infrarroja del LED IR se obstruye por 20 veces para que no caiga en el transistor de fotos.                                         
                                                                                                                  
 El funcionamiento básico de este sensor es el siguiente: Si se pasa algo entre la ranura del sensor, crea un pulso digital en el pin D0. Este pulso va de 0V a 5V y es una señal digital TTL. Entonces con Arduino podemos leer este pulso.
+![](https://github.com/aigora/twA109_1920-autopark/blob/master/Anotaci%C3%B3n%202020-05-13%20113725.png)
 
 
 En el siguiente ["sketch"](https://github.com/aigora/twA109_1920-autopark/blob/master/Lm393/Lm393.ino) de Arduino se soluciona el problema de los rebotes en los pulsos digitales del encoder. Con la función "counter" del "sketch". Esta función se activa por medio de una interrupción en el pin 2 de Arduino, cuando se detecta la rampa de subida del pulso. Para no contar los rebotes la función primero lee la rampa de subida, luego comprueba que ha pasado unos 500 micro-segundos desde la última lectura de un pulso y luego vuelve a leer la señal del pin 2 para verificar que aún se esta leyendo el pulso entrante. Si todo esto se cumple se cuenta el pulso como bueno. De esta manera evitamos leer los rebotes que se generan al inicio del pulso y al final.
