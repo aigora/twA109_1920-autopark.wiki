@@ -3,8 +3,7 @@
 
 ## Sensor Ultrasonido HC-SR04
 
-Un sensor de ultrasonidos lo podemos utilizar para medir distancias y detectar obstáculos. Dispone de un transmisor que emite ondas sonoras de alta frecuencia no audible por el ser humano, y el receptor las recibe cuando las ondas rebotan en un objeto. Midiendo el tiempo entre pulsos y conociendo la velocidad del sonido podemos estimar la distancia del objeto contra cuya
-superficie impactó el impulso de ultrasonidos.
+Un sensor de ultrasonidos lo podemos utilizar para medir distancias y detectar obstáculos. Dispone de un transmisor que emite ondas sonoras de alta frecuencia no audible por el ser humano, y el receptor las recibe cuando las ondas rebotan en un objeto. Midiendo el tiempo entre pulsos y conociendo la velocidad del sonido podemos estimar la distancia del objeto contra cuya superficie impactó el impulso de ultrasonidos.
 
 ![](https://www.infootec.net/wp-content/uploads/2017/05/hc-.jpg)
 
@@ -66,8 +65,8 @@ Al llegar al sensor, el LED infrarrojo y el transistor de foto NPN se colocan di
 Ahora, como he mencionado, la rueda tiene 20 agujeros, por lo que cada vez que la rueda gira una vez, la luz infrarroja del LED IR se obstruye por 20 veces para que no caiga en el transistor de fotos.
 
 
-En el siguiente "sketch" de Arduino se soluciona el problema de los rebotes en los pulsos digitales del encoder. Con la función "counter" del "sketch". Esta función se activa por medio de una interrupción en el pin 2 de Arduino, cuando se detecta la rampa de subida del pulso. Para no contar los rebotes la función primero lee la rampa de subida, luego comprueba que ha pasado unos 500 micro-segundos desde la última lectura de un pulso y luego vuelve a leer la señal del pin 2 para verificar que aún se esta leyendo el pulso entrante. Si todo esto se cumple se cuenta el pulso como bueno. De esta manera evitamos leer los rebotes que se generan al inicio del pulso y al final.
-Esta solució es correcta si no queremos poner un condensador. Pero estamos enviando a Arduino señales buenas y señales malas. lo que provoca más interrupciones de las realmente necesarias.
+En el siguiente ["sketch"](https://github.com/aigora/twA109_1920-autopark/blob/master/Lm393/Lm393.ino) de Arduino se soluciona el problema de los rebotes en los pulsos digitales del encoder. Con la función "counter" del "sketch". Esta función se activa por medio de una interrupción en el pin 2 de Arduino, cuando se detecta la rampa de subida del pulso. Para no contar los rebotes la función primero lee la rampa de subida, luego comprueba que ha pasado unos 500 micro-segundos desde la última lectura de un pulso y luego vuelve a leer la señal del pin 2 para verificar que aún se esta leyendo el pulso entrante. Si todo esto se cumple se cuenta el pulso como bueno. De esta manera evitamos leer los rebotes que se generan al inicio del pulso y al final.
+Esta solución es correcta si no queremos poner un condensador. Pero estamos enviando a Arduino señales buenas y señales malas. lo que provoca más interrupciones de las realmente necesarias.
 
 
 
