@@ -74,4 +74,10 @@ Esta solució es correcta si no queremos poner un condensador. Pero estamos envi
 ![](https://github.com/aigora/twA109_1920-autopark/blob/master/Captura%20de%20pantalla%202020-03-23%20a%20las%2011.41.13.png)
 
 
-(Fuente: http://androminarobot.blogspot.com/2016/07/en-este-tutorial-mostramos-como-usar-el.html  ,  https://www.electronicshub.org/interfacing-lm393-speed-sensor-with-arduino/   )
+(Fuente: http://androminarobot.blogspot.com/2016/07/en-este-tutorial-mostramos-como-usar-el.html  ,  https://www.electronicshub.org/interfacing-lm393-speed-sensor-with-arduino/   )                                             
+                                                                                                                          
+## Arduino Mega:                                                                                                         
+El Arduino Mega 2560 es una placa microcontroladora basada en el ATmega2560 . Tiene 54 pines de entrada/salida digital (de los cuales 15 pueden ser usados como salidas PWM), 16 entradas analógicas, 4 UARTs (puertos seriales de hardware), un oscilador de cristal de 16 MHz, una conexión USB, un conector de alimentación, un cabezal ICSP y un botón de reinicio. Contiene todo lo necesario para soportar el microcontrolador; simplemente hay que conectarlo a un ordenador con un cable USB o alimentarlo con un adaptador de CA a CC o una batería. El Mega es compatible con la mayoría de las marcas diseñadas para el Arduino Duemilanove o Diecimila.                                                                                                          
+                                                                                                         
+
+
