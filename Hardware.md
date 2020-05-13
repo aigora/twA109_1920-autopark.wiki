@@ -81,7 +81,8 @@ Esta solución es correcta si no queremos poner un condensador. Pero estamos env
                                                                                                                           
 ## Arduino Mega:                                                                                                         
 El Arduino Mega 2560 es una placa microcontroladora basada en el ATmega2560 . Tiene 54 pines de entrada/salida digital (de los cuales 15 pueden ser usados como salidas PWM), 16 entradas analógicas, 4 UARTs (puertos seriales de hardware), un oscilador de cristal de 16 MHz, una conexión USB, un conector de alimentación, un cabezal ICSP y un botón de reinicio. Contiene todo lo necesario para soportar el microcontrolador; simplemente hay que conectarlo a un ordenador con un cable USB o alimentarlo con un adaptador de CA a CC o una batería. El Mega es compatible con la mayoría de las marcas diseñadas para el Arduino Duemilanove o Diecimila.  
-![](https://github.com/aigora/twA109_1920-autopark/blob/master/a000067_featured_1_.jpg)                                                                                                        
+![](https://github.com/aigora/twA109_1920-autopark/blob/master/a000067_featured_1_.jpg) 
+![](https://github.com/aigora/twA109_1920-autopark/blob/master/Anotaci%C3%B3n%202020-05-13%20114715.png)                                                                                                       
                                                                                                          
 
 
