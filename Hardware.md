@@ -79,10 +79,14 @@ Esta solución es correcta si no queremos poner un condensador. Pero estamos env
 
 (Fuente: http://androminarobot.blogspot.com/2016/07/en-este-tutorial-mostramos-como-usar-el.html  ,  https://www.electronicshub.org/interfacing-lm393-speed-sensor-with-arduino/   )                                             
                                                                                                                           
-## Arduino Mega:                                                                                                         
+## Arduino Mega                                                                                                         
 El Arduino Mega 2560 es una placa microcontroladora basada en el ATmega2560 . Tiene 54 pines de entrada/salida digital (de los cuales 15 pueden ser usados como salidas PWM), 16 entradas analógicas, 4 UARTs (puertos seriales de hardware), un oscilador de cristal de 16 MHz, una conexión USB, un conector de alimentación, un cabezal ICSP y un botón de reinicio. Contiene todo lo necesario para soportar el microcontrolador; simplemente hay que conectarlo a un ordenador con un cable USB o alimentarlo con un adaptador de CA a CC o una batería. El Mega es compatible con la mayoría de las marcas diseñadas para el Arduino Duemilanove o Diecimila.  
 ![](https://github.com/aigora/twA109_1920-autopark/blob/master/a000067_featured_1_.jpg) 
-![](https://github.com/aigora/twA109_1920-autopark/blob/master/Anotaci%C3%B3n%202020-05-13%20114715.png)                                                                                                       
+![](https://github.com/aigora/twA109_1920-autopark/blob/master/Anotaci%C3%B3n%202020-05-13%20114715.png)  
+## L263 Motor Control Shield                                                                
+L293D es un conductor monolítico integrado, de alto voltaje y alta corriente, de 4 canales. Básicamente esto significa que usando este chip se pueden impulsar motores de corriente continua con fuente de alimentación de hasta 36 voltios, y el chip puede suministrar una corriente máxima de 600mA por canal.  El chip L293D también se conoce como un tipo de H-Bridge. El H-Bridge es típicamente un circuito eléctrico que permite aplicar un voltaje a través de una carga en cualquier dirección a una salida, por ejemplo, un motor.                                                                      
+En nuestro caso se encargará de controlar los cuatro motores de corriente continua.
+                                                                                                    
                                                                                                          
 
 
